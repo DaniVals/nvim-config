@@ -25,7 +25,9 @@ vim.g.maplocalleader = "ñ"
 -- Setup lazy.nvim
 require("lazy").setup({
   spec = {
-    -- import your plugins
+    -- import your plugins archivos para plugins que devuelven tablas
+    -- para añadir un plugin, crear un archivo, le metes el codigo del return (buscar en su web oficial)
+    -- esta linea dice que busque todos los archivos dentro de plugins
     { import = "plugins" },
   },
   -- Configure any other settings here. See the documentation for more details.
