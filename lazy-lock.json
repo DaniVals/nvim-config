@@ -1,0 +1,4 @@
+{
+  "evergarden": { "branch": "main", "commit": "7b64cdecab6e867d6c16d91678dc5b20677ad254" },
+  "lazy.nvim": { "branch": "main", "commit": "85c7ff3711b730b4030d03144f6db6375044ae82" }
+}
