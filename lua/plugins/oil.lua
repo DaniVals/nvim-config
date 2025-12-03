@@ -5,7 +5,14 @@ return {
 		{ "-", "<cmd>Oil<CR>" },
 	},
 	--lo que quiera meter en setup se mete aqui, opts es sintaxys de lazy
-	opts = {},
-	-- dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
+	opts = {
+		view_options = {
+			show_hidden = true,
+			is_always_hidden = function(name)
+				return name == ".."
+			end
+		}
+	},
+	dependencies = { "nvim-tree/nvim-web-devicons" }, -- use if you prefer nvim-web-devicons
 	lazy = false,
 }
