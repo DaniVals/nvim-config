@@ -100,8 +100,8 @@ vim.keymap.set("v", "D", function()
 end, { desc = "Visual smart d", expr = true })
 
 -- Yank only to nvim clipboard (_ registro vacio, " registro nvim * registro pc)
-vim.keymap.set({ "n", "v" }, "<leader>yy", [["*y]])
-vim.keymap.set({ "n", "v" }, "<leader>pp", [["*p]])
+-- vim.keymap.set({ "n", "v" }, "<leader>yy", [["*y]])
+-- vim.keymap.set({ "n", "v" }, "<leader>pp", [["*p]])
 
 -- Appending line below to current line ("lil J")
 vim.keymap.set("n", "J", "mzJ'z")
