@@ -1,4 +1,5 @@
 return {
+	-- explorador de archivos integrado
 	"stevearc/oil.nvim",
 	--para poner aqui las keys del plugin
 	keys = {

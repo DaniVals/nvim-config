@@ -29,6 +29,8 @@ require("lazy").setup({
     -- para añadir un plugin, crear un archivo, le metes el codigo del return (buscar en su web oficial)
     -- esta linea dice que busque todos los archivos dentro de plugins
     { import = "plugins" },
+    { import = "plugins.colors" },
+    { import = "plugins.tools" },
   },
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
